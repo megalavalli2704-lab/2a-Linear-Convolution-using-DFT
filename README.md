@@ -42,15 +42,11 @@
 
 ## CALCULATIONS:
 
-  <img width="1080" height="1467" alt="WhatsApp Image 2026-11-10 at 2 04 31 PM" src="https://github.com/user-attachments/assets/ba94775e-b62c-4b21-b168-75e1eecfea39" />
+<img width="561" height="1280" alt="WhatsApp Image 2026-12-08 at 9 33 04 PM" src="https://github.com/user-attachments/assets/464aa9cf-69ae-48cb-830c-d1212c52b0d1" />
 
-  <img width="899" height="1599" alt="WhatsApp Image 2026-11-10 at 2 04 40 PM" src="https://github.com/user-attachments/assets/332c4402-902b-40a8-bea5-8457d2cde439" />
+<img width="561" height="1280" alt="WhatsApp Image 2026-12-08 at 9 33 04 PM (1)" src="https://github.com/user-attachments/assets/dc3c2d09-e55d-4623-beda-1084ed4d2cce" />
 
-  <img width="982" height="1600" alt="WhatsApp Image 2026-11-10 at 2 04 53 PM" src="https://github.com/user-attachments/assets/5139e7a3-edb7-4dcc-9675-7c7b0611bb4c" />
-  
-  <img width="1600" height="906" alt="WhatsApp Image 2026-11-10 at 2 05 09 PM" src="https://github.com/user-attachments/assets/40b8dce4-ee2f-4d02-955a-2747502c2dc9" />
-
-
+<img width="561" height="1280" alt="WhatsApp Image 2026-12-08 at 9 33 05 PM" src="https://github.com/user-attachments/assets/3efbd0eb-b6b8-45d3-add6-448d08685811" />
 
 ## SAMPLE OUTPUT:
 
